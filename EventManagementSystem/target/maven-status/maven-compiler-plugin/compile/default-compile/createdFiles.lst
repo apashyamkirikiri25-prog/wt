@@ -1,0 +1,12 @@
+com\event\dao\UserDAO.class
+com\event\servlet\LoginServlet.class
+com\event\dao\BookingDAO.class
+com\event\servlet\RegisterServlet.class
+com\event\model\User.class
+com\event\util\HibernateUtil.class
+com\event\servlet\CartServlet.class
+com\event\model\Event.class
+com\event\servlet\EventServlet.class
+com\event\servlet\CheckoutServlet.class
+com\event\dao\EventDAO.class
+com\event\model\Booking.class

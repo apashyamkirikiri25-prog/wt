@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <event>
+        <id>1</id>
+        <title>Tech Conference 2026</title>
+        <description>Annual technology conference for developers.</description>
+        <date>2026-06-15</date>
+        <location>San Francisco, CA</location>
+        <price>299.99</price>
+    </event>
+    <event>
+        <id>2</id>
+        <title>Music Fest Summer</title>
+        <description>Outdoor music festival featuring top artists.</description>
+        <date>2026-07-20</date>
+        <location>Austin, TX</location>
+        <price>150.00</price>
+    </event>
+</catalog>
